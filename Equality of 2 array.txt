@@ -1,0 +1,30 @@
+//Equality of 2 array
+
+using System;
+
+class ArrayEquality
+{
+    public static void Main(string[] args)
+    {
+        int [] arr1 = {1,5,7,8};
+ int [] arr2 = {1,5,7,8};
+  bool areEqual = true;
+ if (arr1.Length != arr2.Length)
+        {
+            areEqual = false;
+     }
+        else
+        {
+   for (int i=0;i<arr1.Length;i++)
+        {
+   if (arr1[i]!=arr2[i])
+                {
+                 areEqual = false;
+                 break;
+        }
+            }
+        }
+  Console.WriteLine("Array equal="+areEqual);
+    }
+}
+

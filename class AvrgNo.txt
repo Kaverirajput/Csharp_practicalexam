@@ -1,0 +1,21 @@
+class AvrgNo
+{
+    public static void Main(String[] args)
+    {
+        Console.WriteLine("Enter number of values:");
+        int n = int.Parse(Console.ReadLine());
+        int[] numbers = new int[n];
+        for (int i = 0; i < n; i++)
+        {
+            Console.WriteLine("Enter Number:");
+            numbers[i] = int.Parse(Console.ReadLine());
+        }
+        int sum = 0;
+for (int i = 0; i < n; i++)
+        {
+            sum = sum + numbers[i];        
+  }
+ double avg = (double)sum / n;  
+        Console.WriteLine("Average = "+avg);
+    }
+}

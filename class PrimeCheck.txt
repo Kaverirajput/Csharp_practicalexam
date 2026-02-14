@@ -1,0 +1,27 @@
+class PrimeCheck
+{
+    public static void Main(String[] args)
+    {
+   Console.WriteLine("enter a number");
+ int num= int.Parse(Console.Readline());
+   bool x=true;
+  if(num<=1)
+    {
+   x=false;
+    } else
+   {
+ for(int i=2;i<=num/2;i++)
+   {
+    if(num%i==0)
+ {
+  x=false;
+   break;
+  }
+   }
+    }
+  if(x)
+   Console.WriteLine("number is prime");
+        else
+   Console.WriteLine("number is not prime");
+    }
+}
